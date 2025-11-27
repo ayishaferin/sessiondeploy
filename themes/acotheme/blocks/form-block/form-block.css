@@ -1,0 +1,75 @@
+
+.section110 .text11 h1 {
+  font-size: 48px;        /* size of main heading */
+  font-weight: 500;       /* boldness */
+  color: #BDBDBD;         /* main color */
+  font-family: 'Outfit', sans-serif;
+  text-align: center; 
+}
+
+.section110 .text11 h1 span {
+  color: black;        /* color for highlighted text */
+  font-weight: 500; 
+       /* make span extra bold */
+}
+
+.section110 .text11 h3 {
+  font-size: 22px;        /* subheading size */
+  font-weight: 500;       /* medium weight */
+  color: #BDBDBD;         /* subheading color */
+  font-family: 'Outfit', sans-serif;
+  margin-top: 10px;
+  text-align: center; 
+}
+
+.section110 .text11 h3 span {
+  color: black;        /* span color in subheading */
+  font-weight: 500;       /* semi-bold */
+}
+
+
+
+
+.section11 {
+  padding: 80px 0;
+  background: white;
+  font-family: 'Outfit', sans-serif;
+}
+
+.container11 {
+  width: 80%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+.left11 img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  display: block;
+}
+
+.right11 {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.right11 {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+
+
+
+
+
+
+
+

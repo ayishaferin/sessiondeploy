@@ -1,0 +1,175 @@
+.main-section {
+      display: flex;
+      justify-content: space-between;
+      align-items: stretch;
+      padding: 65px 0; 
+      padding-left: 71px;
+      padding-right:75px;
+      background: white;
+      border-radius: 35px;
+      gap: 40px;
+      
+    }
+
+    /* Left Box */
+    .left-box {
+      display: flex;
+      gap: 40px;
+      background:#F5F5F5;
+      flex: 1;
+      border-radius: 35px;
+      padding: 25px;
+    }
+
+    .left-box img {
+      width: 50%;
+      border-radius: 25px;
+    }
+
+    .text-content {
+      margin-top: 20px;
+    }
+
+    .text-content h2 {
+      font-size: 22px;
+      font-weight: 700;
+      color: #111;
+      font-weight: 600;
+      font-family: 'Outfit', sans-serif;
+      margin-bottom: 5px;
+    }
+
+    .text-content p {
+      font-size: 18px;
+      color: #555;
+      line-height: 1.5;
+      font-family: 'Outfit', sans-serif;
+      margin-bottom: 15px;
+    }
+
+    /* Learn More Button */
+    .main-section {
+      display: flex;
+      justify-content: space-between;
+      align-items: stretch;
+      padding: 65px 0;
+      background: white;
+      border-radius: 22px;
+      gap: 20px;
+      
+    }
+
+    /* Left Box */
+    .left-box {
+      display: flex;
+      gap: 20px;
+      background:#F5F5F5;
+      flex: 1;
+      border-radius: 22px;
+      padding: 25px;
+    }
+
+    .left-box img {
+      width: 50%;
+      border-radius: 22px;
+    }
+
+    .text-content {
+      margin-top: 20px;
+    }
+
+    .text-content h2 {
+      font-size: 22px;
+      font-weight: 700;
+      color: #111;
+      font-weight: 600;
+      font-family: 'Outfit', sans-serif;
+      margin-bottom: 12px;
+    }
+
+    .text-content p {
+      font-size: 18px;
+      color: #555;
+      line-height: 1.6;
+      font-family: 'Outfit', sans-serif;
+      margin-bottom: 20px;
+    }
+
+    /* Learn More Button */
+    .text-content .btn1{
+      background:#F5F5F5;
+      border: 2px solid black;
+      color: #000;
+      padding: 8px 20px;
+      border-radius: 25px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s;
+      font-family: Outfit;
+      font-family: 'Outfit', sans-serif;
+      text-decoration: none;
+    }
+
+    .text-content .btn1:hover {
+      background: black;
+      color: #fff;
+    }
+
+    /* Right Box */
+ .right-box {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;           /* allows items to wrap into next row */
+  gap: 20px;                 /* same spacing as grid-gap */
+}
+
+/* Each stat box */
+.stat {
+  background: #F5F5F5;
+  border-radius: 35px;
+  padding: 25px;
+  text-align: center;
+  flex: 1 1 calc(50% - 20px);   /* 2 per row (like grid-template-columns: repeat(2, 1fr)) */
+  box-sizing: border-box;
+}
+
+/* Text styles */
+.stat h3 {
+  font-size: 64px;
+  color: black;
+  font-weight: 800;
+  font-family: 'Outfit', sans-serif;
+  text-align: left;
+}
+
+.stat p {
+  margin-top: 8px;
+  font-size: 22px;
+  font-weight: 500;
+  color: black;
+  font-family: 'Outfit', sans-serif;
+  text-align: left;
+}
+
+/* The large box spans full width */
+.stat.large {
+  flex: 1 1 100%;             /* full width (same as grid-column: span 2) */
+  background: #F5F5F5;
+  border-radius: 35px;
+}
+
+.stat.large span {
+  color: black;
+  font-size: 48px;
+  font-weight: 400;
+}
+
+
+
+
+
+
+
+
+
+

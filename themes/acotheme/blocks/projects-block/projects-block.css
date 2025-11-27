@@ -1,0 +1,271 @@
+
+.section7{
+  max-width: 1200px;
+  margin: 55px auto;           /* 55px gap from previous section */
+  padding: 20px 60px;
+  padding-left: 65px;
+  border-radius: 30px;
+  font-family: 'Outfit', sans-serif;
+  position: relative;   /* allows movement without affecting children */
+  top: -50px;    
+
+}
+
+.recent-header-text {
+  text-align: center;
+}
+
+.heading {
+  font-size: 44px;
+  margin-bottom: 10px;
+  position: relative;
+  top: -12px;
+  font-weight: 500;
+  color:#BDBDBD;
+  
+}
+
+.heading span {
+  color: black;
+}
+
+.subheading {
+  color: #666;
+  margin-bottom: 30px;
+  position: relative;
+  top: -20px;
+  font-size: 22px;
+}
+.subheading span{
+  color:black;
+}
+
+.dropdown-box-container {
+  display: flex;
+  align-items: center;
+  justify-content: center; /* center all dropdowns */
+  gap: 20px; /* space between dropdowns */
+  flex-wrap: wrap; /* allows wrapping on smaller screens */
+  padding: 20px;
+}
+
+.filter-wrapper {
+  position: relative;
+  bottom:30px;
+}
+
+.filter-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #fff;
+  border: 1.5px solid #000;
+  border-radius: 30px;
+  padding: 8px 16px;
+  padding-left: 40px;
+  cursor: pointer;
+  transition: 0.3s;
+  border: none;
+}
+
+.filter-button:hover {
+  background-color: #f5f5f5;
+}
+
+.filter-button span {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 500;
+  font-size: 15px;
+  color: #000;
+}
+
+/* Dropdown menu style */
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 110%;
+  left: 0;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+  min-width: 150px;
+  z-index: 10;
+  overflow: hidden;
+  position:relative;
+  top:100px;
+}
+
+.dropdown-menu a {
+  display: block;
+  padding: 10px 15px;
+  color: #000;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.dropdown-menu a:hover {
+  background-color: #f0f0f0;
+}
+
+/* Show dropdown on hover */
+.filter-wrapper:hover .dropdown-menu {
+  display: block;
+}
+
+
+/* === GRID LAYOUT === */
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 per row */
+  gap: 60px;
+  padding-left: 50px;
+  padding-right: 50px;
+}
+
+/* === INDIVIDUAL BOX === */
+.project-box {
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  transition: transform 0.2s;
+}
+
+.project-box:hover {
+  transform: translateY(-5px);
+}
+
+/* === IMAGE STYLING === */
+.project-img {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  
+}
+
+.project-img img {
+  width: 93%;
+  height: 95%;
+  object-fit: cover;
+  border-radius: 28px;
+  position:relative;
+  top:10px; /* crop image nicely */
+}
+
+/* === TEXT PART === */
+.project-text {
+  padding: 15px;
+  text-align: left;
+}
+
+.project-text h3 {
+  margin: 5px 0;
+  font-size: 22px;
+  font-weight: 500;
+}
+.project-text h5{
+  color: #555;
+  font-size: 14px;
+  position: relative;
+  font-weight: 300;
+  
+}
+.project-text hr{
+ position: relative;
+ top:5px;
+}
+
+.project-text p {
+  color: #555;
+  font-size: 14px;
+  position: relative;
+  top:9px;
+}
+
+
+.read-more-btn  {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.read-more-btn a{
+  background-color: white;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  font-size: 16px;
+  border-radius: 25px;
+  cursor: pointer;
+  border-color: black;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.read-more-btn a:hover {
+  background-color: black;
+  
+}
+
+.section7 {
+  position: relative;
+  background: #f4f4f4;
+  padding: 60px 0 120px; /* extra bottom space for curve & button */
+  overflow: visible; /* allow curve to show */
+}
+
+/* Curved cut at bottom center */
+.section7::after {
+  content: "";
+  position: absolute;
+  bottom: 0; /* start from bottom of section */
+  left: 50%;
+  transform: translateX(-50%);
+  width: 200px;   /* width of curved area */
+  height: 50px;  /* height of curve */
+  background: white; /* page background color */
+/* makes the scoop */
+  z-index: 1;
+  border-radius: 20% 20% 0 0;
+  border-top-left-radius: 100% 50%;   /* inward curve on left end */
+  border-top-right-radius: 100% 50%; 
+  border-bottom-left-radius: 10% -10%;   /* adjust for left curve */
+  border-bottom-right-radius: 10% 10%;
+
+
+}
+
+/* Read More button positioned inside the curve */
+.read-more-btn a {
+  position: absolute;
+  bottom: -5px;  /* push it into the curve */
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+}
+
+.read-more-btn a{
+  background-color: white;
+  color: black;
+  border:   2px solid black;
+  padding: 10px 30px;
+  font-size: 16px;
+  border-radius: 15px;
+  cursor: pointer;
+  font-weight: 600;
+  text-decoration: none;
+  
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  
+}
+
+.read-more-btn a:hover {
+  background-color: black;
+  
+  color:white;
+}
+
+
+
+
+
+
+

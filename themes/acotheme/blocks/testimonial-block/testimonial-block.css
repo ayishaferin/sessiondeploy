@@ -1,0 +1,242 @@
+.section101 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 60px 10px; /* optional background */
+}
+
+.section101 .center1 h1 {
+  font-size: 44px;
+  font-weight: 500;
+  color: #BDBDBD;
+  margin-bottom: 10px;
+  font-family: 'Outfit', sans-serif;
+}
+
+.section101 .center1 h1 span {
+  color: black; /* highlight span text */
+}
+
+.section101 .center1 p {
+  font-size: 22px;
+  color: #666;
+  font-weight: 500;
+  font-family: 'Outfit', sans-serif;
+}
+
+.section101 .center1 p span {
+  color: black; /* highlight span text */
+  font-weight: 500;
+}
+
+
+.section10 {
+  background: #fafafa;
+  border-radius: 30px;
+  max-width: 90%;
+  margin: 40px auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+   position: relative;
+   top:-60px;
+   width:1200px;
+}
+
+.section10 .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  width: 90%;
+  gap: 40px;
+  box-sizing: border-box;
+  
+  
+}
+
+/* Left content */
+.section10 .left1 {
+  flex: 1 1 45%;
+
+}
+
+.section10 .left1 h2 {
+  font-size: 26px;
+  font-weight: 500;
+  color: #111;
+  margin-bottom: 15px;
+  
+}
+
+.section10 .left1 p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+/* Stats layout */
+.stats1 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.avatars {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  position: relative;
+  left: 10px;
+}
+
+.avatars img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #fff;   /* optional clean edge */
+  margin-left: -10px;       /* overlap */
+  z-index: 1;               /* base layer */
+}
+
+/* ✅ Make the first image fully visible on top */
+.avatars img:first-child {
+  margin-left: 0;           /* no overlap for first */
+  z-index: 5;               /* stay above others */
+}
+
+/* ✅ Push later images visually "under" the first */
+.avatars img:nth-child(2) {
+  z-index: 4;
+}
+.avatars img:nth-child(3) {
+  z-index: 3;
+}
+.avatars img:nth-child(4) {
+  z-index: 2;
+}
+
+
+/* Below avatar stats */
+.stat-row1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  background-color: #fafafa;
+  position: relative;
+  top:12px;
+  
+}
+
+.stat1 h3 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #111;
+}
+
+.stat1 p {
+  font-size: 16px;
+  color: #777;
+  white-space: nowrap;   /* prevents line breaks */
+  overflow: hidden;      /* optional: hides overflow if too long */
+  text-overflow: ellipsis;
+}
+
+.star {
+  color: #f5a623;
+}
+
+/* Testimonial box */
+.testimonial {
+  flex: 1 1 45%;
+  background: #fafafa;
+  border-radius: 20px;
+  padding: 40px;
+  
+}
+
+.testimonial .user {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.testimonial .user img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  margin-right: 15px;
+  object-fit: cover;
+}
+
+.testimonial .user h4 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.testimonial .user span {
+  font-size: 14px;
+  color: #777;
+}
+
+.testimonial p {
+  font-size: 15px;
+  color: #444;
+  line-height: 1.5;
+  position: relative;
+  bottom:20px;
+}
+
+.testimonial a {
+  color: #008cff;
+  text-decoration: none;
+}
+
+/* Arrows */
+.arrows1 {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  margin-top: 25px;
+  gap: 15px;
+  position: relative;
+  top:-20px;
+}
+
+.arrow1 {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid white;
+  background: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: all 0.3s;
+  color:white;
+}
+
+.arrow1:hover {
+  background:white;
+  color:black;
+  border-color: #111;
+}
+ .testimonial .quote-icon1 {
+  width: 30px;
+  opacity: 0.1;
+  display: block;
+  margin-top: 20px;
+  position: relative;
+  left: 280px;          /* moves it 15px to the right */
+  top: -50px;      
+}
+
+
+
+
